@@ -1,0 +1,103 @@
+{
+  "slug": "how-to-shorten-affiliate-links-for-facebook-x-and-whatsapp",
+  "title": "How to Shorten Affiliate Links for Facebook, X and WhatsApp",
+  "description": "Long affiliate links look messy and many people skip them. Here is how to shorten one, and what to check before you share it.",
+  "date": "2026-12-02",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "If you share affiliate links, you already know the problem. You copy the link from your affiliate program, paste it into a Facebook post or a WhatsApp message, and it stretches across the screen. It is full of codes, symbols and tracking parameters. It looks messy, and honestly it looks a little suspicious. In my experience, many people just scroll past a link like that. This guide shows how to shorten an affiliate link properly, and what to check first so you do not get into trouble."
+    },
+    {
+      "type": "heading",
+      "text": "Why Long Affiliate Links Cause Trouble"
+    },
+    {
+      "type": "paragraph",
+      "text": "A long affiliate link does not tell the reader anything. They cannot see where it leads, and a wall of letters and symbols looks like spam. Messages also have limited space. In chat apps and comments, a very long link can break across several lines or get cut off, and sometimes a broken link simply does not work when someone taps it."
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a trust problem too. People have learned to be careful with strange links, and they are right to be. A clean, short link that sits next to a clear sentence about what it is feels much safer than a huge string of characters."
+    },
+    {
+      "type": "heading",
+      "text": "How to Shorten an Affiliate Link with Cutly"
+    },
+    {
+      "type": "paragraph",
+      "text": "It takes about a minute. First, copy the full link from your affiliate program, exactly as it was given to you. Second, open the Cutly home page and paste the link into the box. Third, complete the quick verification check and press the Shorten button. Then copy the short link that appears."
+    },
+    {
+      "type": "paragraph",
+      "text": "Before you share it, test it. Open the short link in a new tab or a private window. Check that it lands on the right page, and look at the address bar to make sure your affiliate ID or tag is still there. If the ID is missing, the link will not earn you anything, so it is worth ten seconds to check."
+    },
+    {
+      "type": "link",
+      "text": "Shorten an affiliate link with Cutly",
+      "href": "/"
+    },
+    {
+      "type": "heading",
+      "text": "Check Your Affiliate Program's Rules First"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is the step most people skip. Affiliate programs have their own rules, and some of them have rules about shortening or hiding links. Amazon is a well-known example. It offers its own link shortener for its affiliates, and its policies are strict about making sure people can tell where a link leads. Different programs, and even different pages of the same program, say different things, and the rules change over time."
+    },
+    {
+      "type": "paragraph",
+      "text": "So before you shorten any affiliate link with a third-party tool, read your program's terms, or ask their support. If the program gives you its own short link tool, using that is the safest option. If you are not sure, do not guess."
+    },
+    {
+      "type": "heading",
+      "text": "Tell People It Is an Affiliate Link"
+    },
+    {
+      "type": "paragraph",
+      "text": "A short link hides the long address, but it should never hide the truth. If you earn a commission when someone buys through your link, say so in a simple sentence next to it. Many programs require this, and it is also just honest. People are much happier to tap a link when they know what it is."
+    },
+    {
+      "type": "heading",
+      "text": "Tips for Facebook, X and WhatsApp"
+    },
+    {
+      "type": "paragraph",
+      "text": "On Facebook, say what the link is for before the link itself, for example the product name and one line about why you recommend it. In groups, read the rules first, because many groups do not allow promotional links and will remove the post."
+    },
+    {
+      "type": "paragraph",
+      "text": "On WhatsApp, a short link looks tidy in a message and is easy to read out or type. Put one short sentence before it so the person knows what they are about to open. On X, links are handled by the platform in its own way, so the biggest benefit of a short link is in your replies, your bio and the other places where you paste links by hand."
+    },
+    {
+      "type": "heading",
+      "text": "Do Not Use Short Links to Fool People"
+    },
+    {
+      "type": "paragraph",
+      "text": "Short links are also a favourite tool of scammers, because nobody can see where they lead. I once received a short link from a stranger that turned out to be a fake Facebook login page. That experience is the reason I take this seriously. If you share short links, be clear about what is behind them, and never use them to trick anyone."
+    },
+    {
+      "type": "link",
+      "text": "Read how I spotted a fake Facebook login link",
+      "href": "/blog/how-to-spot-a-dangerous-short-link-before-you-click"
+    },
+    {
+      "type": "heading",
+      "text": "The Short Version"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy your full affiliate link, shorten it, test it and check that your ID is still in it. Read your program's rules before you share it, say clearly that it is an affiliate link, and put a line next to it that explains what it is. Done honestly, a short link makes your posts cleaner and easier to trust."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you ever see a Cutly link that leads somewhere harmful, you can report it and I will review it."
+    },
+    {
+      "type": "link",
+      "text": "Report a harmful or suspicious link",
+      "href": "/report-abuse"
+    }
+  ]
+    }
