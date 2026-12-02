@@ -1,0 +1,103 @@
+{
+  "slug": "how-to-check-where-a-short-link-goes-without-clicking-it",
+  "title": "How to Check Where a Short Link Goes Without Clicking It",
+  "description": "A short link hides its destination. Here are five simple steps to see where it leads before you open it, and what to do if you already did.",
+  "date": "2026-12-02",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A short link looks harmless. It is just a few letters and numbers after a domain name. But that is exactly the problem: you cannot see where it goes. It might lead to a news article, a shopping page, or a fake login page built to steal your password. The good news is that you can check a short link before you open it. This guide shows five simple steps, and none of them needs any technical knowledge."
+    },
+    {
+      "type": "heading",
+      "text": "Why You Should Check Before You Click"
+    },
+    {
+      "type": "paragraph",
+      "text": "Opening a bad page is not always harmful on its own. The real danger starts when you type something into it, such as a password, a phone number or a one-time code. Some pages can also try to push a download. Checking first costs you a minute, and it can save you a hacked account."
+    },
+    {
+      "type": "heading",
+      "text": "Step 1: Copy the Link Without Opening It"
+    },
+    {
+      "type": "paragraph",
+      "text": "On most phones and in most apps, you can press and hold the link and choose the option to copy the link address. This copies the link without opening it. If your app does not offer this option, think twice about the link, or ask the person who sent it what it is."
+    },
+    {
+      "type": "heading",
+      "text": "Step 2: Look at the Link Itself"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with the part right after the https://. The real website name is the part just before the first single slash. For example, in a link like facebook.com.secure-login.example/page, the real website is not Facebook. The real website is the last part before the slash, which here is the one ending in .example, and the word facebook is only there to fool you."
+    },
+    {
+      "type": "paragraph",
+      "text": "Watch out for small spelling tricks too, such as a missing letter, an extra letter or a number instead of a letter. If a link claims to be a well-known company but the name looks slightly wrong, do not open it."
+    },
+    {
+      "type": "heading",
+      "text": "Step 3: Use a Redirect Checker"
+    },
+    {
+      "type": "paragraph",
+      "text": "A redirect checker is a free online tool. You paste a short link into it, and it shows you where the link ends up, without opening the page in your own browser. Many free ones exist, so pick one that is well known and does not ask you to sign up. Never paste a private link into any online tool, such as a link to your own documents or an account page."
+    },
+    {
+      "type": "heading",
+      "text": "Step 4: Check the Final Address with a Safety Tool"
+    },
+    {
+      "type": "paragraph",
+      "text": "Once you know the final address, you can check it with a safety service. VirusTotal lets you paste a link and see whether security tools have flagged it. Google also has a Safe Browsing site status page that tells you whether it has found problems on a website."
+    },
+    {
+      "type": "paragraph",
+      "text": "These tools are useful, but they are not perfect. They only know about pages that have already been reported. A brand-new scam page may look clean for the first few hours or days. So a clean result is a good sign, not a promise."
+    },
+    {
+      "type": "heading",
+      "text": "Step 5: Trust Your Instincts and the Warning Signs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even without any tool, some signs should make you stop. The message comes from someone you do not know, or it is completely unexpected. It tries to rush you, for example by saying your account will be closed today. It promises a prize, a lottery win or easy money. Or it tells you to log in through the link. Any one of these is enough reason not to open the link."
+    },
+    {
+      "type": "heading",
+      "text": "What to Do If You Already Opened It"
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not type anything into the page. Close it, and then open the real website or app yourself and look at your account there. If you did enter a password or a code, change that password right away from the real site, log out of other devices and turn on two-step verification."
+    },
+    {
+      "type": "heading",
+      "text": "A Quick Checklist"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy the link instead of opening it. Check the real website name. Look at the final address with a redirect checker. Scan it with a safety tool. And if anything feels wrong, leave it. A link you did not open cannot hurt you."
+    },
+    {
+      "type": "link",
+      "text": "How to protect your Facebook account from phishing links",
+      "href": "/blog/how-to-protect-your-facebook-account-from-phishing-links"
+    },
+    {
+      "type": "link",
+      "text": "Read my story: a fake Facebook login link",
+      "href": "/blog/how-to-spot-a-dangerous-short-link-before-you-click"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you find a Cutly link that leads somewhere harmful, you can report it and I will review it."
+    },
+    {
+      "type": "link",
+      "text": "Report a harmful or suspicious link",
+      "href": "/report-abuse"
+    }
+  ]
+}
