@@ -1,0 +1,120 @@
+{
+  "slug": "7-ways-freelancers-can-use-short-links-with-clients",
+  "title": "7 Ways Freelancers Can Use Short Links with Clients",
+  "description": "Short links make your portfolio, files and proposals look tidy and professional. Here are seven practical ways to use them, and what to remember.",
+  "date": "2026-12-02",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "As a freelancer, you send links all day: your portfolio, a project folder, a payment page, a draft for review. Long links look untidy, and they sometimes break in chat apps. A short link is a small thing, but it makes your messages cleaner and easier for a client to use. Here are seven practical ways freelancers can use short links."
+    },
+    {
+      "type": "heading",
+      "text": "1. In Proposals and First Messages"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you pitch a client, the first message matters. A short, clean link to your portfolio looks more careful than a long one with codes and symbols, and it is easy to read at a glance."
+    },
+    {
+      "type": "heading",
+      "text": "2. In Your Email Signature and Social Bios"
+    },
+    {
+      "type": "paragraph",
+      "text": "Space in a bio or a signature is limited. A short link fits neatly, and it is easy for someone to type by hand if they are reading it on one device and opening it on another."
+    },
+    {
+      "type": "heading",
+      "text": "3. When Sharing Files and Folders"
+    },
+    {
+      "type": "paragraph",
+      "text": "Links to shared folders and documents are often very long. A short link is easier to paste into a chat or an email. One important thing to remember: a short link does not change who can open the file. Before you send it, check the sharing settings on the original, and make sure only the right people have access."
+    },
+    {
+      "type": "heading",
+      "text": "4. In WhatsApp and Messenger Updates"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many clients prefer quick updates in chat. A short link to the latest draft or a review page is easy to tap, and it will not break across several lines or get cut off."
+    },
+    {
+      "type": "heading",
+      "text": "5. On Printed Material"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you give out business cards or print a flyer, nobody can click a printed link. They have to type it. A short link is far easier to type correctly than a long one, so it works better on paper."
+    },
+    {
+      "type": "heading",
+      "text": "6. In Calls and Presentations"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are sharing a link during a video call or a presentation, a short link is easy to read out loud and easy for people to type into their own device."
+    },
+    {
+      "type": "heading",
+      "text": "7. For Team Projects"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you work with other freelancers, designers or developers, you share links to boards, repositories and reference pages all the time. Short links keep your notes and task lists readable."
+    },
+    {
+      "type": "heading",
+      "text": "Things to Remember"
+    },
+    {
+      "type": "paragraph",
+      "text": "A short link depends on the service that created it. If the service stops, the short link stops working, even though the page behind it is fine. So keep the original link saved somewhere. Always test a short link before you send it to a client. And never treat a short link as protection. Anyone who has it can open it, so do not use it to share private or sensitive files without the right access settings on the original."
+    },
+    {
+      "type": "heading",
+      "text": "A Simple Habit That Impresses Clients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whatever link you send, add one short line saying what it is. For example, write that it is the latest draft, or the folder with the final files. A bare link with no explanation makes people wonder whether it is safe to open, and clients are right to be careful. A clear sentence next to a clean short link looks professional and builds trust."
+    },
+    {
+      "type": "paragraph",
+      "text": "It also helps to keep your own list of links. Many freelancers lose time searching old chats for a portfolio or a folder link. Keep one note with the short links you use most, so you can copy and send them in seconds."
+    },
+    {
+      "type": "heading",
+      "text": "Do Not Forget Safety"
+    },
+    {
+      "type": "paragraph",
+      "text": "Clients are more careful with links than they used to be, because scam links are everywhere. If you send a short link without any explanation, a careful client might not open it. Say what it is, send it from the same account you always use, and never ask a client to log in through a link you sent. If you want to read more about how to stay safe with short links, see the guide below."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cutly is a free link shortener built by a freelancer for freelancers. You do not need an account, and it takes a few seconds."
+    },
+    {
+      "type": "link",
+      "text": "Shorten a link with Cutly",
+      "href": "/"
+    },
+    {
+      "type": "link",
+      "text": "Why I built Cutly",
+      "href": "/blog/why-i-built-cutly-free-url-shortener-for-freelancers"
+    },
+    {
+      "type": "link",
+      "text": "How to shorten affiliate links for Facebook, X and WhatsApp",
+      "href": "/blog/how-to-shorten-affiliate-links-for-facebook-x-and-whatsapp"
+    },
+    {
+      "type": "link",
+      "text": "How to check where a short link goes without clicking it",
+      "href": "/blog/how-to-check-where-a-short-link-goes-without-clicking-it"
+    }
+  ]
+    }
