@@ -1,0 +1,99 @@
+{
+  "slug": "why-long-urls-break-in-messages-and-how-to-fix-it",
+  "title": "Why Long URLs Break in Messages and How to Fix It",
+  "description": "Why do long links stop working in chats and emails? Here is what is inside a long URL, why it breaks, and simple ways to fix it.",
+  "date": "2026-12-02",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "You send a link in a chat and the other person says it does not open. Or only half of it is blue and clickable. Or it opens a page that says not found. Long links break more often than short ones, and there are clear reasons for it. This guide explains why, and shows how to avoid the problem."
+    },
+    {
+      "type": "heading",
+      "text": "What Is Inside a Long URL"
+    },
+    {
+      "type": "paragraph",
+      "text": "A web address has several parts. First comes the website name. Then comes the path, which points to a page or a file. After a question mark comes a list of parameters, which are extra details such as search terms, filters or tracking codes. A product page or a shared document can easily have hundreds of characters because of these parameters."
+    },
+    {
+      "type": "heading",
+      "text": "Why Long Links Break"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are a few common causes. The first is line wrapping. When a link is very long, a chat or email app may split it over several lines, and only the first part stays clickable. When someone taps it, they open an incomplete address."
+    },
+    {
+      "type": "paragraph",
+      "text": "The second is punctuation. If you write a link at the end of a sentence, the full stop or bracket right after it can get included in the link, and the address no longer works. The third is copying mistakes. On a phone, it is easy to copy only part of a long link by accident. And the fourth is special characters. Some symbols in a link need to be handled in a particular way, and an app that does not handle them correctly can change or cut the link."
+    },
+    {
+      "type": "heading",
+      "text": "How to Avoid Broken Links"
+    },
+    {
+      "type": "paragraph",
+      "text": "Put the link on a line of its own, with nothing right before or after it. Do not end a sentence with a link. After you paste it, check that the whole link is highlighted as one piece. If you can, send it to yourself or open it once before you send it to someone else."
+    },
+    {
+      "type": "heading",
+      "text": "Can You Remove the Extra Parts?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes you can shorten a long link by deleting the tracking parameters at the end, which usually start after a question mark. But be careful. Some parameters are important, for example the ones that identify a product, a page or an affiliate account. If you remove them, the link may stop working or stop crediting you. If you are not sure what a part does, leave it alone."
+    },
+    {
+      "type": "heading",
+      "text": "Quick Fixes for Common Problems"
+    },
+    {
+      "type": "paragraph",
+      "text": "If only part of the link is clickable, the app has split it across lines. Send the link again on its own line, or use a short link. If the link opens a page that says not found, check the end of the link. A full stop, a comma or a bracket may have been added to it. Delete it and try again."
+    },
+    {
+      "type": "paragraph",
+      "text": "If someone says the link does not open at all, ask them which app they are using, and ask them to copy the whole link and paste it into a browser instead of tapping it. If the link works in a browser but not in the chat app, the app is the problem, not the link. And if a link works for you but not for the other person, it may be a private page that needs a login, so check the sharing settings."
+    },
+    {
+      "type": "heading",
+      "text": "Check the Link Preview"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many chat apps show a small preview of a page when you send a link, with a title and sometimes a picture. If you see a preview, the link usually works. If the preview is missing or looks wrong, it is worth opening the link before you move on."
+    },
+    {
+      "type": "heading",
+      "text": "Use a Short Link"
+    },
+    {
+      "type": "paragraph",
+      "text": "The easiest way to avoid all of these problems is to use a link shortener. It turns the long address into a short one that fits on one line, is hard to break and is easy to copy. You paste the long link into the shortener, complete the verification check, and copy the short link that you get."
+    },
+    {
+      "type": "link",
+      "text": "Shorten a long link with Cutly",
+      "href": "/"
+    },
+    {
+      "type": "heading",
+      "text": "When a Short Link Is Not the Right Choice"
+    },
+    {
+      "type": "paragraph",
+      "text": "A short link depends on the shortener that made it. For something you need to keep for years, such as an important document or a contract, keep the original link too. And never rely on a short link to keep something private."
+    },
+    {
+      "type": "link",
+      "text": "What is a URL shortener and how does it work?",
+      "href": "/blog/what-is-a-url-shortener-and-how-does-it-work"
+    },
+    {
+      "type": "link",
+      "text": "How to check where a short link goes without clicking it",
+      "href": "/blog/how-to-check-where-a-short-link-goes-without-clicking-it"
+    }
+  ]
+}
