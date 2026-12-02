@@ -1,0 +1,111 @@
+{
+  "slug": "how-to-protect-your-facebook-account-from-phishing-links",
+  "title": "How to Protect Your Facebook Account from Phishing Links",
+  "description": "Fake login pages steal Facebook accounts every day. Here are seven simple steps to protect yours, and what to do if you think it was taken over.",
+  "date": "2026-12-02",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Facebook accounts are a favourite target for scammers. A stolen account can be used to message your friends, spread more scam links and even ask for money in your name. Most of these thefts start the same way: a link in a message that leads to a fake login page. This guide explains how it works, and gives seven simple steps that make your account much harder to steal."
+    },
+    {
+      "type": "heading",
+      "text": "How a Facebook Phishing Attack Works"
+    },
+    {
+      "type": "paragraph",
+      "text": "You receive a message or a comment with a link. The bait can be a prize, a job offer, a warning that your page will be closed, or just a friendly message with a link. The link opens a page that looks exactly like the Facebook login screen. You type your phone number or email and your password, and instead of logging you in, the page sends those details to the scammer. The attacker can then log in as you."
+    },
+    {
+      "type": "heading",
+      "text": "1. Never Log In Through a Link in a Message"
+    },
+    {
+      "type": "paragraph",
+      "text": "This one habit stops most attacks. If a message asks you to log in, close it, then open the Facebook app yourself or type the website address into your browser. If the problem is real, you will see it there."
+    },
+    {
+      "type": "heading",
+      "text": "2. Use a Strong Password You Use Nowhere Else"
+    },
+    {
+      "type": "paragraph",
+      "text": "A good password is long, and it is different for every important account. If you reuse one password, a leak from any small website can open your Facebook account too. A password manager can remember long passwords for you, and many phones have one built in."
+    },
+    {
+      "type": "heading",
+      "text": "3. Turn On Two-Step Verification"
+    },
+    {
+      "type": "paragraph",
+      "text": "Two-step verification means a password alone is not enough to log in. Facebook also asks for a code from an authentication app, a security key or an SMS message. An authentication app is usually safer than SMS. You can usually find the setting in Facebook's Accounts Center, under Password and security. Menu names can change over time, so if you do not see it, search for two-factor authentication in the Facebook help section."
+    },
+    {
+      "type": "heading",
+      "text": "4. Turn On Login Alerts"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the same Password and security area, you can ask Facebook to alert you when someone logs in from a device or place it does not recognise. If you get an alert you did not expect, change your password straight away."
+    },
+    {
+      "type": "heading",
+      "text": "5. Check Where You Are Logged In"
+    },
+    {
+      "type": "paragraph",
+      "text": "Facebook shows you a list of the devices where your account is currently logged in. Look through it now and then. If you see a device or a place you do not know, log it out, and change your password."
+    },
+    {
+      "type": "heading",
+      "text": "6. Never Share Codes or PINs"
+    },
+    {
+      "type": "paragraph",
+      "text": "A one-time code sent to your phone is a key to your account. No genuine support team needs your password, a one-time code or your mobile banking PIN. If someone asks for them, it is a scam, even if the message looks official and even if it comes from a friend's account."
+    },
+    {
+      "type": "heading",
+      "text": "7. Be Careful with Prizes, Jobs and Page Warnings"
+    },
+    {
+      "type": "paragraph",
+      "text": "Scam messages follow patterns. A lottery win you never entered, a job that pays too well for simple work, or a warning that your page will be deleted unless you verify it through a link are all common traps. If it sounds too good, or too urgent, it is almost certainly a trick."
+    },
+    {
+      "type": "heading",
+      "text": "What to Do If You Think Your Account Was Taken Over"
+    },
+    {
+      "type": "paragraph",
+      "text": "Act quickly. Open the real Facebook site or app and try to log in. If you can, change your password, log out of all other devices and turn on two-step verification. If you cannot log in, use Facebook's help page for hacked or compromised accounts to recover it. Tell your friends not to open any strange links that came from your account, so that they do not fall for the same trick."
+    },
+    {
+      "type": "heading",
+      "text": "The Short Version"
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not log in through links, use a strong and unique password, turn on two-step verification and login alerts, check your logged-in devices, and never share codes. These few habits protect you from most Facebook phishing."
+    },
+    {
+      "type": "link",
+      "text": "How to check where a short link goes without clicking it",
+      "href": "/blog/how-to-check-where-a-short-link-goes-without-clicking-it"
+    },
+    {
+      "type": "link",
+      "text": "Read my story: a fake Facebook login link",
+      "href": "/blog/how-to-spot-a-dangerous-short-link-before-you-click"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you see a Cutly link that leads to a fake page, please tell me so I can review it."
+    },
+    {
+      "type": "link",
+      "text": "Report a harmful or suspicious link",
+      "href": "/report-abuse"
+    }
+  ]
+}
