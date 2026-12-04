@@ -23,11 +23,44 @@
     },
     {
       "type": "heading",
+      "text": "Where Freelancers Use Short Links Every Day"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are the situations where I find a short link most useful in my own work:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Client proposals and invoices: a long Google Drive, Behance or Figma link looks messy inside a PDF or an email. A short link looks clean and professional."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chat apps: long links often wrap across several lines or break when they are copied. A short link is easier to paste and harder to damage."
+    },
+    {
+      "type": "paragraph",
+      "text": "Social media bios and posts: profile bios have very limited space, so a short portfolio link saves valuable characters."
+    },
+    {
+      "type": "paragraph",
+      "text": "Marketplace messages: when you send a work sample to a buyer, a tidy link is quicker to read and quicker to open."
+    },
+    {
+      "type": "link",
+      "text": "Read more articles on the Cutly blog",
+      "href": "/blog"
+    },
+    {
+      "type": "heading",
       "text": "How to Shorten a Link with Cutly"
     },
     {
       "type": "paragraph",
       "text": "Using Cutly takes only a few seconds. Paste your long link into the box on the home page, complete the quick verification check, and press the Shorten button. You will get a short link that you can copy and share anywhere."
+    },
+    {
+      "type": "paragraph",
+      "text": "A quick tip: before you share the new link, open it once yourself and make sure it goes to the right page. This takes five seconds and saves you from sending a wrong link to a client."
     },
     {
       "type": "heading",
@@ -65,6 +98,34 @@
     {
       "type": "paragraph",
       "text": "As a general rule, be careful with short links from people you do not know. A short link hides where it leads, so think before you click, especially if the message asks for passwords, payments or personal details."
+    },
+    {
+      "type": "heading",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Do I need an account to use Cutly? No. You can shorten a link without signing up."
+    },
+    {
+      "type": "paragraph",
+      "text": "Is Cutly really free? Yes. My goal is to keep Cutly free to use."
+    },
+    {
+      "type": "paragraph",
+      "text": "Why is there a verification check? It uses Cloudflare Turnstile to stop automated bots from spamming the service."
+    },
+    {
+      "type": "paragraph",
+      "text": "Are there limits on how many links I can create? Yes. Each visitor can create a limited number of links per hour and per day. This makes mass spamming harder."
+    },
+    {
+      "type": "paragraph",
+      "text": "Can I use Cutly for private files? A short link is not a security feature. Anyone who has the link can open it, so do not rely on it to protect sensitive files."
+    },
+    {
+      "type": "paragraph",
+      "text": "How do I report a harmful link? Use the Report Abuse page. I review every report and can disable a link so that it no longer redirects."
     },
     {
       "type": "heading",
