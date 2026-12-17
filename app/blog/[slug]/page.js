@@ -26,8 +26,9 @@ export function generateStaticParams() {
   }));
 }
 
-export function generateMetadata({ params }) {
-  const post = getPost(params.slug);
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const post = getPost(slug);
 
   if (!post || isDraft(post)) return {};
 
@@ -56,8 +57,9 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function Post({ params }) {
-  const post = getPost(params.slug);
+export default async function Post({ params }) {
+  const { slug } = await params;
+  const post = getPost(slug);
 
   if (!post || isDraft(post)) notFound();
 
@@ -118,4 +120,4 @@ export default function Post({ params }) {
       })}
     </article>
   );
-      }
+    }
