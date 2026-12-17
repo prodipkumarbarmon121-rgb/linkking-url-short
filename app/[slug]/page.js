@@ -8,6 +8,8 @@ export const metadata = {
 };
 
 export default async function SlugPage({ params }) {
+  const { slug } = await params;
+
   const supabase = createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
@@ -16,7 +18,7 @@ export default async function SlugPage({ params }) {
   const { data } = await supabase
     .from('links')
     .select('original_url, disabled')
-    .eq('slug', params.slug)
+    .eq('slug', slug)
     .maybeSingle();
 
   if (!data || data.disabled) notFound();
