@@ -15,6 +15,8 @@ const BLOCKED_DOMAINS = [
   'is.gd',
   'cutt.ly',
   'rebrand.ly',
+  'rb.gy',
+  'shorturl.at',
   'pornhub.com',
   'xvideos.com',
   'xnxx.com',
@@ -36,10 +38,17 @@ const BLOCKED_KEYWORDS = [
   'xhamster',
   'camgirl',
   'escort',
+  'casino',
+  'betting',
+  '1xbet',
+  'melbet',
+  'linebet',
+  'babu88',
+  'jeetbuzz',
 ];
 
-const MAX_PER_HOUR = 20;
-const MAX_PER_DAY = 100;
+const MAX_PER_HOUR = 2;
+const MAX_PER_DAY = 5;
 
 function getIp(req) {
   const fwd = req.headers.get('x-forwarded-for');
@@ -63,14 +72,36 @@ function randomSlug() {
 }
 
 function isBlocked(hostname) {
-  const h = hostname.toLowerCase();
+  const h = hostname.toLowerCase().replace(/\.+$/, '');
+  if (!h.includes('.')) return true;
   if (BLOCKED_DOMAINS.some((d) => h === d || h.endsWith('.' + d))) return true;
   return BLOCKED_KEYWORDS.some((k) => h.includes(k));
 }
 
+// Cloudflare family DNS answers 0.0.0.0 for known malware and adult domains
+async function isUnsafeByDns(hostname) {
+  try {
+    const res = await fetch(
+      `https://family.cloudflare-dns.com/dns-query?name=${encodeURIComponent(hostname)}&type=A`,
+      {
+        headers: { accept: 'application/dns-json' },
+        cache: 'no-store',
+        signal: AbortSignal.timeout(3000),
+      }
+    );
+    const data = await res.json();
+    return (data.Answer || []).some((a) => a.data === '0.0.0.0');
+  } catch (e) {
+    return false; // if Cloudflare is unreachable, keep the site working
+  }
+}
+
 async function verifyTurnstile(token, ip) {
   const secret = process.env.TURNSTILE_SECRET_KEY;
-  if (!secret) return true;
+  if (!secret) {
+    console.error('TURNSTILE_SECRET_KEY is missing');
+    return process.env.NODE_ENV !== 'production';
+  }
   if (!token || typeof token !== 'string') return false;
   try {
     const form = new URLSearchParams();
@@ -88,48 +119,43 @@ async function verifyTurnstile(token, ip) {
   }
 }
 
+function fail(error, status = 400) {
+  return NextResponse.json({ error }, { status });
+}
+
 export async function POST(req) {
   let body;
   try {
     body = await req.json();
   } catch (e) {
-    return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
+    return fail('Invalid request.');
   }
 
   const ip = getIp(req);
 
-  const human = await verifyTurnstile(body.token, ip);
-  if (!human) {
-    return NextResponse.json(
-      { error: 'Verification failed. Please try again.' },
-      { status: 400 }
-    );
-  }
+  const human = await verifyTurnstile(body?.token, ip);
+  if (!human) return fail('Verification failed. Please try again.');
 
   const raw = typeof body.url === 'string' ? body.url.trim() : '';
-  if (!raw || raw.length > 2048) {
-    return NextResponse.json({ error: 'Please enter a valid link.' }, { status: 400 });
-  }
+  if (!raw || raw.length > 2048) return fail('Please enter a valid link.');
 
   let parsed;
   try {
     parsed = new URL(raw);
   } catch (e) {
-    return NextResponse.json({ error: 'Please enter a valid link.' }, { status: 400 });
+    return fail('Please enter a valid link.');
   }
 
   if (!['http:', 'https:'].includes(parsed.protocol)) {
-    return NextResponse.json({ error: 'Only http and https links are allowed.' }, { status: 400 });
+    return fail('Only http and https links are allowed.');
   }
   if (!parsed.hostname.includes('.') || parsed.username || parsed.password) {
-    return NextResponse.json({ error: 'This link is not allowed.' }, { status: 400 });
+    return fail('This link is not allowed.');
   }
-  if (/^\d+\.\d+\.\d+\.\d+$/.test(parsed.hostname)) {
-    return NextResponse.json({ error: 'Links to IP addresses are not allowed.' }, { status: 400 });
+  if (/^\d+\.\d+\.\d+\.\d+\.?$/.test(parsed.hostname)) {
+    return fail('Links to IP addresses are not allowed.');
   }
-  if (isBlocked(parsed.hostname)) {
-    return NextResponse.json({ error: 'This domain is not allowed.' }, { status: 400 });
-  }
+  if (isBlocked(parsed.hostname)) return fail('This domain is not allowed.');
 
   const supabase = createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -141,29 +167,31 @@ export async function POST(req) {
   const hourAgo = new Date(Date.now() - 60 * 60 * 1000).toISOString();
   const dayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
 
-  const [hour, day] = await Promise.all([
-    supabase.from('links').select('id', { count: 'exact', head: true }).eq('ip_hash', ipHash).gte('created_at', hourAgo),
-    supabase.from('links').select('id', { count: 'exact', head: true }).eq('ip_hash', ipHash).gte('created_at', dayAgo),
-  ]);
+  const countSince = (since) =>
+    supabase
+      .from('links')
+      .select('id', { count: 'exact', head: true })
+      .eq('ip_hash', ipHash)
+      .gte('created_at', since);
 
-  if ((hour.count || 0) >= MAX_PER_HOUR || (day.count || 0) >= MAX_PER_DAY) {
-    return NextResponse.json(
-      { error: 'Too many links created. Please try again later.' },
-      { status: 429 }
-    );
+  const [hour, day] = await Promise.all([countSince(hourAgo), countSince(dayAgo)]);
+
+  if (hour.error || day.error) {
+    return fail('Could not create the link. Please try again.', 500);
   }
+  if ((hour.count || 0) >= MAX_PER_HOUR || (day.count || 0) >= MAX_PER_DAY) {
+    return fail('Limit reached: 2 links per hour and 5 per day. Please try again later.', 429);
+  }
+
+  if (await isUnsafeByDns(parsed.hostname)) return fail('This domain is not allowed.');
 
   for (let attempt = 0; attempt < 3; attempt++) {
     const slug = randomSlug();
     const { error } = await supabase
       .from('links')
       .insert({ slug, original_url: parsed.href, ip_hash: ipHash });
-    if (!error) {
-      return NextResponse.json({ slug });
-    }
-    if (error.code !== '23505') {
-      return NextResponse.json({ error: 'Could not create the link. Please try again.' }, { status: 500 });
-    }
+    if (!error) return NextResponse.json({ slug });
+    if (error.code !== '23505') break;
   }
-  return NextResponse.json({ error: 'Could not create the link. Please try again.' }, { status: 500 });
-      }
+  return fail('Could not create the link. Please try again.', 500);
+}
