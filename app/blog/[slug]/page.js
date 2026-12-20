@@ -20,6 +20,26 @@ function formatDate(date) {
   });
 }
 
+// Finds a safe YouTube video ID from a "video" block.
+// Works with either item.id ("2Ls1nhKvG-0") or item.url / item.embedUrl.
+function getYouTubeId(item) {
+  const idPattern = /^[A-Za-z0-9_-]{11}$/;
+
+  if (typeof item.id === 'string' && idPattern.test(item.id)) {
+    return item.id;
+  }
+
+  const source = item.url || item.embedUrl;
+  if (typeof source === 'string') {
+    const match = source.match(
+      /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/
+    );
+    if (match) return match[1];
+  }
+
+  return null;
+}
+
 export function generateStaticParams() {
   return POSTS.filter((p) => !isDraft(p)).map((p) => ({
     slug: p.slug,
@@ -114,8 +134,47 @@ export default function Post({ params }) {
           );
         }
 
+        if (item.type === 'video') {
+          const videoId = getYouTubeId(item);
+
+          // If the video ID is missing or invalid, show nothing instead of a broken box.
+          if (!videoId) return null;
+
+          return (
+            <div
+              key={i}
+              style={{
+                position: 'relative',
+                width: '100%',
+                aspectRatio: '16 / 9',
+                margin: '24px 0',
+                borderRadius: '12px',
+                overflow: 'hidden',
+                background: '#000',
+              }}
+            >
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+                title={item.title || 'YouTube video'}
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                referrerPolicy="strict-origin-when-cross-origin"
+                style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  width: '100%',
+                  height: '100%',
+                  border: 0,
+                }}
+              />
+            </div>
+          );
+        }
+
         return <p key={i}>{item.text}</p>;
       })}
     </article>
   );
-      }
+}
