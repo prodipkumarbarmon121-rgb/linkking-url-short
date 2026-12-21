@@ -1,0 +1,15 @@
+# Cutly
+
+> Cutly (cutly.bd) is a free URL shortener. Paste a long web address, get a short link instantly, and share it anywhere. No signup is needed.
+
+## How it works
+
+- Paste a long link into the box on the home page.
+- Complete the quick verification check.
+- Press "Shorten" and you instantly get a short link.
+- Share the short link in messages, social media posts, and more.
+
+## Main pages
+
+- [Home](https://cutly.bd/): Free URL shortener tool
+- [Blog](https://cutly.bd/blog): Articles and guides about links and URL shortening
