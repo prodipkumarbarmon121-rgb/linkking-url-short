@@ -10,8 +10,8 @@ const FACEBOOK_URL = 'https://www.facebook.com/cutly.bd';
 const YOUTUBE_URL = 'https://youtube.com/@cutly-bd';
 
 const socialLinks = [
-  { name: 'Facebook', url: FACEBOOK_URL },
-  { name: 'YouTube', url: YOUTUBE_URL },
+  { name: 'Facebook', url: FACEBOOK_URL, icon: 'fa-brands fa-facebook' },
+  { name: 'YouTube', url: YOUTUBE_URL, icon: 'fa-brands fa-youtube' },
 ].filter((item) => item.url);
 
 export const metadata = {
@@ -70,6 +70,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        />
         {adsenseId && (
           <script
             async
@@ -101,10 +105,17 @@ export default function RootLayout({ children }) {
           <div className="wrap">
             {socialLinks.length > 0 && (
               <p>
-                <span style={{ marginRight: '16px' }}>Follow us:</span>
                 {socialLinks.map((item) => (
-                  <a key={item.name} href={item.url} target="_blank" rel="noopener noreferrer">
-                    {item.name}
+                  <a
+                    key={item.name}
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={item.name}
+                    title={item.name}
+                    style={{ fontSize: '28px' }}
+                  >
+                    <i className={item.icon} aria-hidden="true" />
                   </a>
                 ))}
               </p>
