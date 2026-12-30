@@ -5,6 +5,15 @@ import { SITE } from '../lib/site';
 const adsenseId = process.env.NEXT_PUBLIC_ADSENSE_ID;
 const gscCode = process.env.NEXT_PUBLIC_GSC_CODE;
 
+// আপনার লিংক দুটি নিচের ' ' এর ভেতরে বসান। ফাঁকা রাখলে সেই লিংক দেখাবে না।
+const FACEBOOK_URL = 'https://www.facebook.com/cutly.bd';
+const YOUTUBE_URL = 'https://youtube.com/@cutly-bd';
+
+const socialLinks = [
+  { name: 'Facebook', url: FACEBOOK_URL },
+  { name: 'YouTube', url: YOUTUBE_URL },
+].filter((item) => item.url);
+
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
@@ -52,6 +61,7 @@ const jsonLd = {
       url: SITE.url,
       email: SITE.email,
       founder: { '@type': 'Person', name: 'Prodip Kumar Barmon' },
+      sameAs: socialLinks.map((item) => item.url),
     },
   ],
 };
@@ -89,6 +99,16 @@ export default function RootLayout({ children }) {
 
         <footer className="site">
           <div className="wrap">
+            {socialLinks.length > 0 && (
+              <p>
+                <span style={{ marginRight: '16px' }}>Follow us:</span>
+                {socialLinks.map((item) => (
+                  <a key={item.name} href={item.url} target="_blank" rel="noopener noreferrer">
+                    {item.name}
+                  </a>
+                ))}
+              </p>
+            )}
             <p>
               <Link href="/privacy-policy">Privacy Policy</Link>
               <Link href="/terms">Terms of Service</Link>
