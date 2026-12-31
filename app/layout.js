@@ -98,7 +98,7 @@ export default function RootLayout({ children }) {
               <img
                 src="/header-logo.png"
                 alt={SITE.name}
-                style={{ height: '44px', width: 'auto' }}
+                style={{ height: '32px', width: 'auto' }}
               />
             </Link>
             <nav>
