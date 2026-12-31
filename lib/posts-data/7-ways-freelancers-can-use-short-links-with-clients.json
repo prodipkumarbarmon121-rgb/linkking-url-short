@@ -103,6 +103,11 @@
     },
     {
       "type": "link",
+      "text": "লিংক ছোট করার সহজ উপায় (বাংলা গাইড)",
+      "href": "/blog/link-short-korar-sohoj-upay-free"
+    },
+    {
+      "type": "link",
       "text": "Why I built Cutly",
       "href": "/blog/why-i-built-cutly-free-url-shortener-for-freelancers"
     },
@@ -117,4 +122,4 @@
       "href": "/blog/how-to-check-where-a-short-link-goes-without-clicking-it"
     }
   ]
-    }
+}
