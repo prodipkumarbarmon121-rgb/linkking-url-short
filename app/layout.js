@@ -59,6 +59,7 @@ const jsonLd = {
       '@type': 'Organization',
       name: SITE.name,
       url: SITE.url,
+      logo: new URL('/logo.png', SITE.url).toString(),
       email: SITE.email,
       founder: { '@type': 'Person', name: 'Prodip Kumar Barmon' },
       sameAs: socialLinks.map((item) => item.url),
@@ -89,7 +90,17 @@ export default function RootLayout({ children }) {
       <body>
         <header className="site">
           <div className="wrap">
-            <Link href="/" className="logo">{SITE.name}</Link>
+            <Link
+              href="/"
+              className="logo"
+              style={{ display: 'inline-flex', alignItems: 'center' }}
+            >
+              <img
+                src="/header-logo.png"
+                alt={SITE.name}
+                style={{ height: '44px', width: 'auto' }}
+              />
+            </Link>
             <nav>
               <Link href="/">Home</Link>
               <Link href="/blog">Blog</Link>
